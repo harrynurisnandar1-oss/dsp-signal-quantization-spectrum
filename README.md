@@ -61,7 +61,7 @@ Save to sinyal_gabung.npz ──► Load back ──► Transform (DFT / Z) ─�
 ## 📁 Repository Structure
 
 ```
-Pengolahan_Kuatisasi_Sinyal/
+dsp-signal-quantization-spectrum/
 ├── pengolahan_sinyal_digital.ipynb   # Main notebook: generation, storage & spectral analysis
 ├── sinyal_gabung.npz                 # Saved signals (t, sn1, sn2, snt)
 ├── requirements.txt                  # Python dependencies
@@ -81,8 +81,8 @@ Pengolahan_Kuatisasi_Sinyal/
 ### Installation
 
 ```bash
-git clone https://github.com/<your-username>/Pengolahan_Kuatisasi_Sinyal.git
-cd Pengolahan_Kuatisasi_Sinyal
+git clone https://github.com/harrynurisnandar1-oss/dsp-signal-quantization-spectrum.git
+cd dsp-signal-quantization-spectrum
 
 python -m venv .venv
 # Windows
@@ -98,15 +98,6 @@ pip install -r requirements.txt
 ```bash
 jupyter notebook pengolahan_sinyal_digital.ipynb
 ```
-
-> [!IMPORTANT]
-> The notebook saves and loads the data file using a **hard-coded absolute Windows path** in the `save_path` variable:
->
-> ```python
-> save_path = 'D:\\kuliah\\smt 7\\Pengolahan Sinyal Digital\\UTS_SAMPLING\\Pengolahan_Kuatisasi_Sinyal'
-> ```
->
-> Before you run the notebook, change `save_path` to a folder on your machine (for example `'.'` to use the repository folder).
 
 ## 💾 Data File
 
